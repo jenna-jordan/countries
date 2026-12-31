@@ -1,4 +1,4 @@
-Population: 1.4 billion
+Population: 1.41 billion
 Capital: Beijing
 Largest City: Shanghai
 
